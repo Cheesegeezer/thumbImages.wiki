@@ -1,3 +1,3 @@
 Welcome to the thumbImages wiki!
 
-![](https://github.com/Cheesegeezer/Emby.AdminBuddy/blob/master/thumb.jpg?raw=true)
+![image](https://user-images.githubusercontent.com/5146466/193540383-69cace68-bcae-48d9-af92-e1cccbeb9126.png)
