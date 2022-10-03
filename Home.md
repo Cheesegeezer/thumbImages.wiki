@@ -1,3 +1,17 @@
 Welcome to the thumbImages wiki!
 
+Admin-Buddy
 ![image](https://user-images.githubusercontent.com/5146466/193540383-69cace68-bcae-48d9-af92-e1cccbeb9126.png)
+
+
+Sub-Killer
+![thumb](https://user-images.githubusercontent.com/5146466/193609944-665af481-44f6-4657-9009-515ea4c6fdbe.jpg)
+
+Media Toolbox
+![thumb](https://user-images.githubusercontent.com/5146466/193610110-270c1df2-87ec-4190-9fc7-66e67e295557.jpg)
+
+End Credits
+![thumb](https://user-images.githubusercontent.com/5146466/193610227-70a17227-2d45-4a56-9b24-5382c1b8d2e4.jpg)
+
+TV End Credits
+![thumb](https://user-images.githubusercontent.com/5146466/193610316-030db428-9ed0-4b40-8788-b8c966a68f52.jpg)
