@@ -18,3 +18,6 @@ TV End Credits
 INTROS BACKUP
 ![thumb](https://user-images.githubusercontent.com/5146466/198158285-2632d85a-e555-417e-8b3e-7d15736812bd.jpg)
 
+Iridium Icon
+![Iridium_Icon_full](https://user-images.githubusercontent.com/5146466/211830326-f0b25f94-80b8-40d0-a4a4-f972e84be0ed.png)
+
