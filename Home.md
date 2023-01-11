@@ -20,4 +20,7 @@ INTROS BACKUP
 
 Iridium Icon
 ![Iridium_Icon_full](https://user-images.githubusercontent.com/5146466/211830326-f0b25f94-80b8-40d0-a4a4-f972e84be0ed.png)
+![Iridum-Fanart-Banner](https://user-images.githubusercontent.com/5146466/211830607-e7ab98fc-a651-46cb-9d6f-fbc84630bf94.jpg)
+
+![appicon](https://user-images.githubusercontent.com/5146466/211830808-743bf33d-aa82-4f41-ad04-7c3ce650e840.png)
 
