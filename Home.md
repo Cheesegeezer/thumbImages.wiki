@@ -24,6 +24,8 @@ WATCH HISTORY CHANNEL
 SECURITY CAMS CHANNEL
 ![thumb](https://user-images.githubusercontent.com/5146466/216301114-e4471e1d-ada5-4619-a463-2d903faad89e.jpg)
 
+BULKY - MASS METADATA EDITOR
+![image](https://user-images.githubusercontent.com/5146466/228567753-38b1031b-265d-465f-ac94-c17bee2ffe06.png)
 
 
 
